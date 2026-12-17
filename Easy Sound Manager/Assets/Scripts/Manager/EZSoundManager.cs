@@ -20,13 +20,10 @@ namespace EasySoundManager
             {
                 Debug.LogWarning($"There are Multiple Sound Manager instance: {this.name}\nPlease Remove one of them from the scene");
                 Destroy(gameObject);
+                return;
             }
 
             instance = this;
-        }
-
-        private void Start()
-        {
             _PoolAudioSource = new ObjectPool<AudioSource>(PoolCreateAudioSource, PoolGetAudioSource, PoolReleaseAudioSource, PoolDestroyAudioSource, _collectionCheck, _minPoolSize, _maxPoolSize);
         }
 
@@ -59,7 +56,7 @@ namespace EasySoundManager
         {
             if (audioSource != null)
             {
-                Destroy(audioSource);
+                Destroy(audioSource.gameObject);
             }
         }
         #endregion
@@ -68,6 +65,12 @@ namespace EasySoundManager
         #region Helper Functions
         private void PlaySoundHelper(AudioClip clip, Vector3 position, float volume = 1, float pitch = 1)
         {
+            if (clip == null)
+            {
+                Debug.LogWarning("No Audio Clip Assigned");
+                return;
+            }
+
             AudioSource source = _PoolAudioSource.Get();
             source.transform.position = position;
             source.clip = clip;
@@ -77,13 +80,23 @@ namespace EasySoundManager
             source.gameObject.SetActive(true);
             source.Play();
 
-            float clipLength = clip.length;
+            float clipLength;
+
+            if (Mathf.Approximately(pitch, 0f))
+            {
+                clipLength = clip.length;
+            }
+            else
+            {
+                clipLength = clip.length / Mathf.Abs(pitch);
+            }
+
             StartCoroutine(ReleaseAudioSource(source, clipLength));
         }
 
         private IEnumerator ReleaseAudioSource(AudioSource source, float time)
         {
-            yield return new WaitForSeconds(time);
+            yield return new WaitForSecondsRealtime(time);
             _PoolAudioSource.Release(source);
         }
         #endregion
@@ -112,6 +125,11 @@ namespace EasySoundManager
         /// <param name="pitch">min -3 , max +3. If nothings is assign default is 1</param>
         public void PlayRandomSound(AudioClip[] clip, Vector3 position, float volume = 1, float pitch = 1)
         {
+            if (clip == null || clip.Length <= 0)
+            {
+                Debug.LogWarning("No Audio Clip Assigned to the list or it is null");
+                return;
+            }
             PlaySoundHelper(clip[Random.Range(0, clip.Length)], position, volume, pitch);
         }
         #endregion
