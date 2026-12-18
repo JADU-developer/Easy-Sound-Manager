@@ -17,4 +17,4 @@ just import it and write one line of code to play any sound you want.
 2. Click the **`+`** button in the top-left corner.
 3. Select **Add package from git URL...**
 4. Paste the following URL and click **Add**:
-```https://github.com/JADU-developer/Easy-Sound-Manager.git```
+```https://github.com/JADU-developer/Easy-Sound-Manager.git?path=/Easy%20Sound%20Manager/Assets/EasySoundManager```
