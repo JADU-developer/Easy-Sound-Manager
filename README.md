@@ -12,7 +12,7 @@ I am using Unity's Object Pool to optimize it.
 ## How to use it?
 Just import it and write one line of code to play any sound you want.
 
-## Installation (Recommended — Imports to `Assets/`)
+## Installation (Recommended Imports to `Assets/`)
 1. Go to the [Releases](https://github.com/JADU-developer/Easy-Sound-Manager/releases) page on the right side of this repository.
 2. Download the latest `EasySoundManager v1.0.0.unitypackage` file.
 3. Double-click the downloaded file, drag it into your Unity project, or go to **Assets > Import Package > Custom Package...** in Unity.
