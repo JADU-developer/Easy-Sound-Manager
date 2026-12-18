@@ -308,59 +308,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1466184883
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1466184885}
-  - component: {fileID: 1466184884}
-  m_Layer: 0
-  m_Name: test
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1466184884
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1466184883}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 80edf159a2ac4d546bcb6b277e1aa234, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::test
-  _audioClip:
-  - {fileID: 8300000, guid: 8e5c252bea2c9fa4faf7a690a3d97dad, type: 3}
-  - {fileID: 8300000, guid: ad8d88d319fb2e444a6bde1bc933aa45, type: 3}
-  - {fileID: 8300000, guid: 2337f664ab7724441a46044dce5b2978, type: 3}
-  - {fileID: 8300000, guid: 57f14aabd93b81049a6a1de1bba65147, type: 3}
-  - {fileID: 8300000, guid: e670a545caf6b30448b7667c1926c42d, type: 3}
-  _volume: 0.7
-  _pitch: 1
-  _playRate: 0.1
---- !u!4 &1466184885
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1466184883}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -175.13416, y: 0, z: -42.98368}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &7890587071120146424
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -425,4 +372,3 @@ SceneRoots:
   - {fileID: 963194228}
   - {fileID: 705507995}
   - {fileID: 7890587071120146424}
-  - {fileID: 1466184885}
