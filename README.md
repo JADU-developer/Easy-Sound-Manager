@@ -26,3 +26,7 @@ If you prefer installing it inside the `Packages/` folder via Git URL:
 4. Paste the following URL and click **Add**:
 ```text
 [https://github.com/JADU-developer/Easy-Sound-Manager.git?path=/Easy%20Sound%20Manager/Assets/EasySoundManager](https://github.com/JADU-developer/Easy-Sound-Manager.git?path=/Easy%20Sound%20Manager/Assets/EasySoundManager)
+```
+## Credit
+Music and SFX - Pixabay </br>
+Font - JetBrain Mono (Google Fonts)
