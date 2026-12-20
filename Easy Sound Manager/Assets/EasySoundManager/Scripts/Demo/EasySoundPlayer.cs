@@ -6,8 +6,8 @@ namespace EasySoundManager
     public class EasySoundPlayer : MonoBehaviour
     {
         [SerializeField] private AudioClip _AudioToPlay;
-        [SerializeField, Range(0f, 1f)] private float _volume;
-        [SerializeField, Range(-3, 3)] private float _pitch;
+        [SerializeField, Range(0f, 1f)] private float _volume = 1f;
+        [SerializeField, Range(-3, 3)] private float _pitch = 1f;
 
         public void Play()
         {

@@ -46,12 +46,12 @@ public class EZSoundMixerManager : MonoBehaviour
 
     private void Load()
     {
-        float MasterValue = PlayerPrefs.GetFloat(MASTER_VOLUME_PARAMETER , 1f);
-        float SFXValue = PlayerPrefs.GetFloat(SFX_VOLUME_PARAMETER , 1f);
-        float MusicValue = PlayerPrefs.GetFloat(MUSIC_VOLUME_PARAMETER , 1f);
+        float MasterValue = PlayerPrefs.GetFloat(MASTER_VOLUME_PARAMETER, 1f);
+        float SFXValue = PlayerPrefs.GetFloat(SFX_VOLUME_PARAMETER, 1f);
+        float MusicValue = PlayerPrefs.GetFloat(MUSIC_VOLUME_PARAMETER, 1f);
 
         if (_MasterSlider != null) _MasterSlider.value = MasterValue;
-        if(_SFXSlider != null) _SFXSlider.value = SFXValue;
+        if (_SFXSlider != null) _SFXSlider.value = SFXValue;
         if (_MusicSlider != null) _MusicSlider.value = MusicValue;
 
         HandleMasterVolumeChange(MasterValue);
@@ -65,7 +65,7 @@ public class EZSoundMixerManager : MonoBehaviour
         float dB = Mathf.Log10(Mathf.Clamp(value, 0.0001f, 1f)) * 20f;
         _audioMixer.SetFloat(MASTER_VOLUME_PARAMETER, dB);
 
-        PlayerPrefs.SetFloat(MASTER_VOLUME_PARAMETER , value); // you can change this with your save manager
+        PlayerPrefs.SetFloat(MASTER_VOLUME_PARAMETER, value); // you can change this with your save manager
     }
 
     private void HandleSFXVolumeChange(float value)
@@ -73,7 +73,7 @@ public class EZSoundMixerManager : MonoBehaviour
         float dB = Mathf.Log10(Mathf.Clamp(value, 0.0001f, 1f)) * 20f;
         _audioMixer.SetFloat(SFX_VOLUME_PARAMETER, dB);
 
-        PlayerPrefs.SetFloat(SFX_VOLUME_PARAMETER , value); // you can change this with your save manager
+        PlayerPrefs.SetFloat(SFX_VOLUME_PARAMETER, value); // you can change this with your save manager
     }
 
     private void HandleMusicVolumeChange(float value)
@@ -81,12 +81,13 @@ public class EZSoundMixerManager : MonoBehaviour
         float dB = Mathf.Log10(Mathf.Clamp(value, 0.0001f, 1f)) * 20f;
         _audioMixer.SetFloat(MUSIC_VOLUME_PARAMETER, dB);
 
-        PlayerPrefs.SetFloat(MUSIC_VOLUME_PARAMETER , value); // you can change this with your save manager
+        PlayerPrefs.SetFloat(MUSIC_VOLUME_PARAMETER, value); // you can change this with your save manager
     }
 
     void OnDestroy()
     {
-        _MasterSlider.onValueChanged.RemoveListener(HandleMasterVolumeChange);
-        _SFXSlider.onValueChanged.RemoveListener(HandleSFXVolumeChange);
+        if (_MasterSlider != null) _MasterSlider.onValueChanged.RemoveListener(HandleMasterVolumeChange);
+        if (_SFXSlider != null) _SFXSlider.onValueChanged.RemoveListener(HandleSFXVolumeChange);
+        if (_MusicSlider != null) _MusicSlider.onValueChanged.RemoveListener(HandleMusicVolumeChange);
     }
 }
