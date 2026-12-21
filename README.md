@@ -37,3 +37,5 @@ If you prefer installing it inside the `Packages/` folder via Git URL:
 ## Credit
 Music and SFX - Pixabay </br>
 Font - JetBrain Mono (Google Fonts)
+
+``` No AI was used ```
