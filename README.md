@@ -1,8 +1,6 @@
 # Easy-Sound-Manager
 An easy to use Optimized Sound Manager for Unity with plug-and-play features and almost no setup required.
 
-<img width="1920" height="1080" alt="Thumbnail_sound manager" src="https://github.com/user-attachments/assets/02887940-ea3a-4c56-8b08-25e858dc263f" />
-
 ## Why?
 Every game needs to add SFX, for which we need a sound manager.
 
@@ -11,6 +9,15 @@ I am using Unity's Object Pool to optimize it.
 
 ## How to use it?
 Just import it and write one line of code to play any sound you want.
+
+## Try Out the Demo : [Demo Link](https://play.unity.com/en/games/31c11992-997d-442a-a4dc-6bb322d3a61d/build)
+
+<img width="1366" height="661" alt="Screenshot 2026-12-20 151359" src="https://github.com/user-attachments/assets/513df23f-c14e-4c3b-a1af-f238abf96dc3" />
+<img width="1365" height="767" alt="Screenshot 2026-12-20 151408" src="https://github.com/user-attachments/assets/86f995c5-d9b8-491c-9f59-a5cfd57a8ecf" />
+<img width="1365" height="767" alt="Screenshot 2026-12-20 151420" src="https://github.com/user-attachments/assets/8ba39faa-c4e9-44a2-92a8-d9f59ec6fdc1" />
+<img width="1365" height="767" alt="Screenshot 2026-12-20 151428" src="https://github.com/user-attachments/assets/3c66d6ca-9bb7-40cb-936b-dbcff37341be" />
+<img width="1365" height="767" alt="Screenshot 2026-12-20 151435" src="https://github.com/user-attachments/assets/f6059a66-68b1-4993-8c85-026f62d16c58" />
+
 
 ## Installation (Recommended Imports to `Assets/`)
 1. Go to the [Releases](https://github.com/JADU-developer/Easy-Sound-Manager/releases) page on the right side of this repository.
